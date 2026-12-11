@@ -31,7 +31,7 @@ export const dependencies = {
 
 	"@elysiajs/bearer": "^1.4.1",
 
-	"@elysiajs/cors": "^1.4.0",
+	"@elysiajs/cors": "^1.4.3",
 
 	"@elysiajs/html": "^1.4.0",
 
